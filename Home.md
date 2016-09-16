@@ -12,8 +12,9 @@ Ator	Descrição
 Cliente	Usuário da máquina de vender bilhetes.
 
 
-1.2	Diagrama dos Casos de Uso
-[![Casos de uso.png](httpss15.postimg.org8dxke6wh7Casos_de_uso.png)](httpspostimg.orgimagep1p2gor8n)
+1.2	Diagrama dos Casos de Uso:
+
+[![Casos de uso.png](https://s15.postimg.org/8dxke6wh7/Casos_de_uso.png)](https://postimg.org/image/p1p2gor8n/)
  
 
 
@@ -98,30 +99,33 @@ Ações do Ator	Ações do Sistema
 
 1.4.1	Tela principal
 
- 
+ [![Tela.png](https://s16.postimg.org/q2rf8h9id/Tela.png)](https://postimg.org/image/zajnp6gkh/)
 
 
 2	Projeto Orientado a Objetos
 
 2.1	Diagrama de Classes Principal
 
- 
+[![classe de classe.png](https://s16.postimg.org/3x7bi6jj9/classe_de_classe.png)](https://postimg.org/image/61roj9l5t/) 
 
 
 2.2	Diagrama de Classes de interação
 
+[![Diagrama de classes interação.png](https://s16.postimg.org/wbcr22739/Diagrama_de_classes_intera_o.png)](https://postimg.org/image/elb2h0ti9/)
  
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
+[![DS - Inserir dinheiro.png](https://s16.postimg.org/7jd4utpwl/DS_Inserir_dinheiro.png)](https://postimg.org/image/64bk63otd/)
  
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
+[![DS - Solicitar bilhete.png](https://s16.postimg.org/a1ytvibmt/DS_Solicitar_bilhete.png)](https://postimg.org/image/btrsqeuzl/)
  
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
- 
+[![DS - Solicitar troco.png](https://s16.postimg.org/q1hhf27ol/DS_Solicitar_troco.png)](https://postimg.org/image/ag05v3vq9/)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
