@@ -93,53 +93,53 @@ Pós-condição	O valor em nota de papel-moeda é devolvido e o saldo disponíve
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
->>>Fluxo Principal
+>>>###Fluxo Principal
 Ações do Ator	Ações do Sistema
 1. O Cliente solicita devolução do saldo restante como troco.	
 	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
 	3. O Sistema zera o valor do saldo.
 	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
->>1.4	Protótipos
+>>###1.4	Protótipos
 
->>>1.4.1	Tela principal
+>>>###1.4.1	Tela principal
 
 >>> [![Tela.png](https://s16.postimg.org/q2rf8h9id/Tela.png)](https://postimg.org/image/zajnp6gkh/)
 
 
-2	Projeto Orientado a Objetos
+##2	Projeto Orientado a Objetos
 
->2.1	Diagrama de Classes Principal
+>###2.1	Diagrama de Classes Principal
 
 >>[![classe de classe.png](https://s16.postimg.org/3x7bi6jj9/classe_de_classe.png)](https://postimg.org/image/61roj9l5t/) 
 
 
->2.2	Diagrama de Classes de interação
+>###2.2	Diagrama de Classes de interação
 
 >>[![Diagrama de classes interação.png](https://s16.postimg.org/wbcr22739/Diagrama_de_classes_intera_o.png)](https://postimg.org/image/elb2h0ti9/)
  
->2.3	Diagrama de Seqüência – Inserir dinheiro
+>###2.3	Diagrama de Seqüência – Inserir dinheiro
 
 >>[![DS - Inserir dinheiro.png](https://s16.postimg.org/7jd4utpwl/DS_Inserir_dinheiro.png)](https://postimg.org/image/64bk63otd/)
  
 
->2.4	Diagrama de Seqüência – Solicitar bilhete
+>###2.4	Diagrama de Seqüência – Solicitar bilhete
 
 >>[![DS - Solicitar bilhete.png](https://s16.postimg.org/a1ytvibmt/DS_Solicitar_bilhete.png)](https://postimg.org/image/btrsqeuzl/)
  
 
->2.5	Diagrama de Seqüência – Solicitar troco
+>###2.5	Diagrama de Seqüência – Solicitar troco
 
 >> [![DS - Solicitar troco.png](https://s16.postimg.org/q1hhf27ol/DS_Solicitar_troco.png)](https://postimg.org/image/ag05v3vq9/)
 
 >>É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
 
-3	Inspeção
+##3	Inspeção
 
 >Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
->**Tabela 1. Defeitos de requisitos [Shull 1998]**
+>###Tabela 1. Defeitos de requisitos [Shull 1998]
 
 >**Tipos de Defeito** 	**Descrição** 
 
@@ -154,7 +154,7 @@ Ações do Ator	Ações do Sistema
 >**Informação estranha** 	Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido 
 
 
-**Tabela 2. Defeitos de código [Jones 2009]**
+>###Tabela 2. Defeitos de código [Jones 2009]
 
 >**Tipos de Defeito** 	**Descrição** 
 
@@ -175,7 +175,7 @@ Ações do Ator	Ações do Sistema
 >**Dados** 	Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz). 
 
 
-4	Referências
+##4	Referências
 
 >Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 >Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
