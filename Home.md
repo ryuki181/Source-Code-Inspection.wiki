@@ -2,30 +2,26 @@
 ## PROF. CALEBE DE PAULA BIANCHINI
 ## DATA DE ENTREGA: ---
 
->1	Engenharia de Requisitos
+>##1	Engenharia de Requisitos
 
 >As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
->>1.1	Catálogo dos Atores
+>>###1.1	Catálogo dos Atores
 
->**Ator**	
+>**Ator**	Cliente	
 
-> Cliente	
-
->**Descrição**
-
->Usuário da máquina de vender bilhetes.
+>**Descrição**  Usuário da máquina de vender bilhetes.
 
 
->1.2	Diagrama dos Casos de Uso:
+>###1.2	Diagrama dos Casos de Uso:
 
 >>[![Casos de uso.png](https://s15.postimg.org/8dxke6wh7/Casos_de_uso.png)](https://postimg.org/image/p1p2gor8n/)
  
 
 
->1.3	Especificação dos Casos de Uso
+>###1.3	Especificação dos Casos de Uso
 
->>1.3.1	CSU01 – Inserir dinheiro
+>>###1.3.1	CSU01 – Inserir dinheiro
 
 >>>Identificador	CSU01
 Nome	Inserir dinheiro
@@ -55,7 +51,7 @@ Ações do Ator	Ações do Sistema
 	4. Volta ao passo 6 do Fluxo Principal.
 
 
->>1.3.2	CSU02 – Solicitar bilhete
+>>###1.3.2	CSU02 – Solicitar bilhete
 
 >>>Identificador	CSU02
 Nome	Solicitar bilhete
@@ -80,7 +76,7 @@ Ações do Ator	Ações do Sistema
 	2. Volta ao passo 3 do Fluxo Principal.
 
 
->>1.3.2	CSU03 – Solicitar troco
+>>###1.3.2	CSU03 – Solicitar troco
 
 >>>Identificador	CSU03
 Nome	Solicitar troco
