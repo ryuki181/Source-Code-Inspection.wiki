@@ -2,27 +2,27 @@
 ## PROF. CALEBE DE PAULA BIANCHINI
 ## DATA DE ENTREGA: ---
 
-1	Engenharia de Requisitos
+>1	Engenharia de Requisitos
 
-As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
+>As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
-1.1	Catálogo dos Atores
+>>1.1	Catálogo dos Atores
 
-Ator	Descrição
+>Ator	Descrição
 Cliente	Usuário da máquina de vender bilhetes.
 
 
-1.2	Diagrama dos Casos de Uso:
+>1.2	Diagrama dos Casos de Uso:
 
-[![Casos de uso.png](https://s15.postimg.org/8dxke6wh7/Casos_de_uso.png)](https://postimg.org/image/p1p2gor8n/)
+>>[![Casos de uso.png](https://s15.postimg.org/8dxke6wh7/Casos_de_uso.png)](https://postimg.org/image/p1p2gor8n/)
  
 
 
-1.3	Especificação dos Casos de Uso
+>1.3	Especificação dos Casos de Uso
 
-1.3.1	CSU01 – Inserir dinheiro
+>>1.3.1	CSU01 – Inserir dinheiro
 
-Identificador	CSU01
+>>>Identificador	CSU01
 Nome	Inserir dinheiro
 Atores	Cliente
 Sumário	Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
@@ -33,7 +33,7 @@ Pós-condição	O valor inserido é adicionado ao saldo total disponível.
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
-Fluxo Principal
+>>>Fluxo Principal
 Ações do Ator	Ações do Sistema
 1. O Cliente insere uma nota de papel-moeda.	
 	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
@@ -42,7 +42,7 @@ Ações do Ator	Ações do Sistema
 	5. O Sistema informa que a nota de papel-moeda foi aceita.
 	6. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
-Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
+>>>Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
 Ações do Ator	Ações do Sistema
 	1. O Sistema devolve a nota de papel-moeda.
 	2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.
@@ -50,9 +50,9 @@ Ações do Ator	Ações do Sistema
 	4. Volta ao passo 6 do Fluxo Principal.
 
 
-1.3.2	CSU02 – Solicitar bilhete
+>>1.3.2	CSU02 – Solicitar bilhete
 
-Identificador	CSU02
+>>>Identificador	CSU02
 Nome	Solicitar bilhete
 Atores	Cliente
 Sumário	Um único bilhete de transporte é impresso.
@@ -63,21 +63,21 @@ Pós-condição	Um bilhete é impresso e seu valor é debitado do saldo disponí
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
-Fluxo Principal
+>>>Fluxo Principal
 Ações do Ator	Ações do Sistema
 1. O Cliente solicita impressão do bilhete de transporte.	
 	2. O Sistema verifica o saldo e emite o bilhete.
 	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
-Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
+>>>Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
 Ações do Ator	Ações do Sistema
 	1. O Sistema informa que o saldo é insuficiente.
 	2. Volta ao passo 3 do Fluxo Principal.
 
 
-1.3.2	CSU03 – Solicitar troco
+>>1.3.2	CSU03 – Solicitar troco
 
-Identificador	CSU03
+>>>Identificador	CSU03
 Nome	Solicitar troco
 Atores	Cliente
 Sumário	O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.
@@ -88,51 +88,51 @@ Pós-condição	O valor em nota de papel-moeda é devolvido e o saldo disponíve
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
-Fluxo Principal
+>>>Fluxo Principal
 Ações do Ator	Ações do Sistema
 1. O Cliente solicita devolução do saldo restante como troco.	
 	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
 	3. O Sistema zera o valor do saldo.
 	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
-1.4	Protótipos
+>>1.4	Protótipos
 
-1.4.1	Tela principal
+>>>1.4.1	Tela principal
 
- [![Tela.png](https://s16.postimg.org/q2rf8h9id/Tela.png)](https://postimg.org/image/zajnp6gkh/)
+>>> [![Tela.png](https://s16.postimg.org/q2rf8h9id/Tela.png)](https://postimg.org/image/zajnp6gkh/)
 
 
 2	Projeto Orientado a Objetos
 
-2.1	Diagrama de Classes Principal
+>2.1	Diagrama de Classes Principal
 
-[![classe de classe.png](https://s16.postimg.org/3x7bi6jj9/classe_de_classe.png)](https://postimg.org/image/61roj9l5t/) 
+>>[![classe de classe.png](https://s16.postimg.org/3x7bi6jj9/classe_de_classe.png)](https://postimg.org/image/61roj9l5t/) 
 
 
-2.2	Diagrama de Classes de interação
+>2.2	Diagrama de Classes de interação
 
-[![Diagrama de classes interação.png](https://s16.postimg.org/wbcr22739/Diagrama_de_classes_intera_o.png)](https://postimg.org/image/elb2h0ti9/)
+>>[![Diagrama de classes interação.png](https://s16.postimg.org/wbcr22739/Diagrama_de_classes_intera_o.png)](https://postimg.org/image/elb2h0ti9/)
  
-2.3	Diagrama de Seqüência – Inserir dinheiro
+>2.3	Diagrama de Seqüência – Inserir dinheiro
 
-[![DS - Inserir dinheiro.png](https://s16.postimg.org/7jd4utpwl/DS_Inserir_dinheiro.png)](https://postimg.org/image/64bk63otd/)
- 
-
-2.4	Diagrama de Seqüência – Solicitar bilhete
-
-[![DS - Solicitar bilhete.png](https://s16.postimg.org/a1ytvibmt/DS_Solicitar_bilhete.png)](https://postimg.org/image/btrsqeuzl/)
+>>[![DS - Inserir dinheiro.png](https://s16.postimg.org/7jd4utpwl/DS_Inserir_dinheiro.png)](https://postimg.org/image/64bk63otd/)
  
 
-2.5	Diagrama de Seqüência – Solicitar troco
+>2.4	Diagrama de Seqüência – Solicitar bilhete
 
-[![DS - Solicitar troco.png](https://s16.postimg.org/q1hhf27ol/DS_Solicitar_troco.png)](https://postimg.org/image/ag05v3vq9/)
+>>[![DS - Solicitar bilhete.png](https://s16.postimg.org/a1ytvibmt/DS_Solicitar_bilhete.png)](https://postimg.org/image/btrsqeuzl/)
+ 
+
+>2.5	Diagrama de Seqüência – Solicitar troco
+
+>> [![DS - Solicitar troco.png](https://s16.postimg.org/q1hhf27ol/DS_Solicitar_troco.png)](https://postimg.org/image/ag05v3vq9/)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
 
 3	Inspeção
 
-Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
+>Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
 Tabela 1. Defeitos de requisitos [Shull 1998].
 Tipos de Defeito 	Descrição 
