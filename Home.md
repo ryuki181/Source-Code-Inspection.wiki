@@ -134,7 +134,7 @@ Ações do Ator	Ações do Sistema
 
 >Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
-Tabela 1. Defeitos de requisitos [Shull 1998].
+>Tabela 1. Defeitos de requisitos [Shull 1998].
 Tipos de Defeito 	Descrição 
 Omissão 	Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software. 
 Ambiguidade 	Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas interpretações. 
@@ -142,7 +142,7 @@ Fato incorreto 	Informações dos artefatos do sistema que são contraditórias 
 Inconsistência 	Ocorre quando duas ou mais informações são contraditórias entre si. 
 Informação estranha 	Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido 
 
-Tabela 2. Defeitos de código [Jones 2009].
+>Tabela 2. Defeitos de código [Jones 2009].
 Tipos de Defeito 	Descrição 
 Comissão 	Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi especificado. 
 Inicialização 	Ocorre quando se tenta acessar uma variável que não foi inicializada. 
@@ -155,6 +155,6 @@ Dados 	Ocorre quando uma estrutura de dados é manipulada de forma incorreta (po
 
 4	Referências
 
-Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
+>Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
 Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of Empirical Studies, Ph.D. Thesis, University of Maryland, College Park.
