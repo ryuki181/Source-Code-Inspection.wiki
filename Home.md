@@ -127,7 +127,7 @@ Ações do Ator	Ações do Sistema
 
 >> [![DS - Solicitar troco.png](https://s16.postimg.org/q1hhf27ol/DS_Solicitar_troco.png)](https://postimg.org/image/ag05v3vq9/)
 
-É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
+>>É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
 
 3	Inspeção
